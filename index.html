@@ -2,6 +2,10 @@
 <html class="intro" lang="en">
 <head>
 <meta charset="utf-8">
+<style>/* start screen: hide the page from the first paint, before any script runs */
+html.intro:not(.light),html.intro:not(.light) body{background:#000}
+html.intro body>*:not(#enter):not(canvas):not(script):not(style),html.intro body>* .rv{visibility:hidden!important;opacity:0!important;transition:none!important}
+</style>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cris Gian Macaraeg — Data Scientist</title>
 <meta name="claude:search" content="Dark, motion-heavy personal portfolio for a Manila-based data scientist, Cris Gian Macaraeg. A black background with a moving ring of white particles, a draggable 3D project carousel, an about section, and a sliding awards row. Also known as a data science portfolio or personal website."><meta name="description" content="Portfolio of Cris Gian Macaraeg, a data scientist based in Manila.">
